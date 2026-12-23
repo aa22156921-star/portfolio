@@ -1,0 +1,7 @@
+[package]
+name = "attendance-check"
+version = "0.1.0"
+edition = "2021"
+description = "Finds late, missing and out-of-range punches from shift and punch CSVs"
+
+[dependencies]
